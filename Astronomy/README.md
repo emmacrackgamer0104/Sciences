@@ -4,7 +4,7 @@ Astronomy is the scientific study of celestial objects, space, and the physical 
 
 ## Topics
 
-- [ ] The Solar System
+- [x] [The Solar System](Solar_System.md)
 - [ ] The Sun and stars
 - [ ] Planets, moons, and dwarf planets
 - [ ] Galaxies
